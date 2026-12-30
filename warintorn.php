@@ -10,4 +10,4 @@ echo 'my cholnathee อายุ ' . ((10 * 2) + (4 / 4) - 2);
 ?>
  
 </body>
-</html>
+</html> 
